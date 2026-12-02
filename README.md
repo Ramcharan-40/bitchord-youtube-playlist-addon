@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # BitChord YouTube Playlist Metadata Add-on
 
 A small Express server that exposes metadata from one YouTube playlist through a search endpoint.
@@ -66,6 +65,3 @@ Your service URL will look like `https://your-service-name.onrender.com`. Try `/
 - The YouTube Data API returns up to 50 playlist entries per page; this server follows pagination.
 - Deleted or unavailable videos are skipped.
 - A metadata-only source may not satisfy a BitChord version that requires every source to provide playable streams.
-=======
-# bitchord-youtube-playlist-addon
->>>>>>> 73414c435d4bfd74c6fee45e08fb0bed1de5af1d
